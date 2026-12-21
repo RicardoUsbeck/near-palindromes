@@ -1,0 +1,686 @@
+{
+  "settings": {
+    "min_count": 5,
+    "min_len": 4,
+    "shuffles": 10,
+    "seed": 1,
+    "examples": 25
+  },
+  "types": 2536863,
+  "tokens": 851387297,
+  "excluded_types": {
+    "too_short": 19705,
+    "acronym_or_roman_numeral": 29930,
+    "single_repeated_letter": 14,
+    "too_rare": 6883714
+  },
+  "letter_match_probability_q": 0.06262252710722901,
+  "palindromes": {
+    "types": 816,
+    "tokens": 1758144,
+    "types_shuffled": 453.1,
+    "types_repaired": 673.0,
+    "share_types": 0.00032165710170395487,
+    "share_tokens": 0.0020650343341920923,
+    "ratio_to_shuffled": 1.8009269476936658,
+    "ratio_to_repaired": 1.212481426448737
+  },
+  "exactly_k_any_position": {
+    "1": {
+      "types": 21408,
+      "tokens": 30309833,
+      "types_shuffled": 15582.7,
+      "types_repaired": 21389.0,
+      "share_types": 0.008438768668233168,
+      "share_tokens": 0.035600522942733075,
+      "ratio_to_shuffled": 1.3738312359218876,
+      "ratio_to_repaired": 1.0008883070737296
+    },
+    "2": {
+      "types": 213192,
+      "tokens": 269870815,
+      "types_shuffled": 201052.9,
+      "types_repaired": 214627.1,
+      "share_types": 0.08403764807165386,
+      "share_tokens": 0.31697773263816975,
+      "ratio_to_shuffled": 1.0603776419041955,
+      "ratio_to_repaired": 0.9933135191222358
+    },
+    "3": {
+      "types": 450507,
+      "tokens": 218934326,
+      "types_shuffled": 452872.0,
+      "types_repaired": 457301.1,
+      "share_types": 0.17758428421243086,
+      "share_tokens": 0.2571500969904652,
+      "ratio_to_shuffled": 0.9947777738522143,
+      "ratio_to_repaired": 0.9851430490764181
+    },
+    "4": {
+      "types": 493345,
+      "tokens": 146082264,
+      "types_shuffled": 495423.9,
+      "types_repaired": 497615.0,
+      "share_types": 0.1944704936766392,
+      "share_tokens": 0.17158144655757063,
+      "ratio_to_shuffled": 0.9958037954971489,
+      "ratio_to_repaired": 0.9914190689589342
+    }
+  },
+  "near_palindromes_all": {
+    "types": 106692,
+    "tokens": 40464801,
+    "types_shuffled": 108872.0,
+    "types_repaired": 100338.1,
+    "share_types": 0.042056666047792096,
+    "share_tokens": 0.04752807698985436,
+    "ratio_to_shuffled": 0.9799764861488721,
+    "ratio_to_repaired": 1.0633248985181103
+  },
+  "weak_near_palindromes": {
+    "types": 126914,
+    "tokens": 43678879,
+    "types_shuffled": 131150.2,
+    "types_repaired": 122517.0,
+    "share_types": 0.05002792819320555,
+    "share_tokens": 0.05130318381999538,
+    "ratio_to_shuffled": 0.9676996298900039,
+    "ratio_to_repaired": 1.0358888970510214
+  },
+  "strong_near_palindromes": {
+    "types": 3589,
+    "tokens": 1727963,
+    "types_shuffled": 1672.4,
+    "types_repaired": 3014.6,
+    "share_types": 0.0014147393848229091,
+    "share_tokens": 0.0020295851325110854,
+    "ratio_to_shuffled": 2.146017699115044,
+    "ratio_to_repaired": 1.190539375041465
+  },
+  "near_palindromes_by_arm": {
+    "1": {
+      "types": 94946,
+      "tokens": 37703701,
+      "types_shuffled": 103171.9,
+      "types_repaired": 90221.3,
+      "share_types": 0.03742653820880355,
+      "share_tokens": 0.0442850170925207,
+      "ratio_to_shuffled": 0.9202699572267256,
+      "ratio_to_repaired": 1.0523678998196657
+    },
+    "2": {
+      "types": 11081,
+      "tokens": 2683551,
+      "types_shuffled": 5434.0,
+      "types_repaired": 9547.0,
+      "share_types": 0.004367993068604808,
+      "share_tokens": 0.0031519744415449036,
+      "ratio_to_shuffled": 2.039197644460802,
+      "ratio_to_repaired": 1.1606787472504452
+    },
+    "3": {
+      "types": 630,
+      "tokens": 74146,
+      "types_shuffled": 254.7,
+      "types_repaired": 539.5,
+      "share_types": 0.0002483382035214357,
+      "share_tokens": 8.708844994665219e-05,
+      "ratio_to_shuffled": 2.473498233215548,
+      "ratio_to_repaired": 1.1677479147358665
+    },
+    "4": {
+      "types": 32,
+      "tokens": 3330,
+      "types_shuffled": 10.9,
+      "types_repaired": 28.3,
+      "share_types": 1.2614003988390386e-05,
+      "share_tokens": 3.911263430560675e-06,
+      "ratio_to_shuffled": 2.935779816513761,
+      "ratio_to_repaired": 1.1307420494699647
+    },
+    "5": {
+      "types": 3,
+      "tokens": 73,
+      "types_shuffled": 0.5,
+      "types_repaired": 2.0,
+      "share_types": 1.1825628739115987e-06,
+      "share_tokens": 8.57424115408196e-08,
+      "ratio_to_shuffled": 6.0,
+      "ratio_to_repaired": 1.5
+    },
+    "6": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    }
+  },
+  "strong_near_palindromes_by_length": {
+    "4": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "5": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "6": {
+      "types": 859,
+      "tokens": 1017836,
+      "types_shuffled": 420.6,
+      "types_repaired": 815.9,
+      "share_types": 0.00033860716956335445,
+      "share_tokens": 0.0011955029204528994,
+      "ratio_to_shuffled": 2.0423204945316216,
+      "ratio_to_repaired": 1.052825101115333
+    },
+    "7": {
+      "types": 1043,
+      "tokens": 429588,
+      "types_shuffled": 525.6,
+      "types_repaired": 894.0,
+      "share_types": 0.00041113769249659913,
+      "share_tokens": 0.0005045741245068166,
+      "ratio_to_shuffled": 1.9843987823439877,
+      "ratio_to_repaired": 1.1666666666666667
+    },
+    "8": {
+      "types": 1352,
+      "tokens": 219569,
+      "types_shuffled": 601.2,
+      "types_repaired": 1002.5,
+      "share_types": 0.0005329416685094938,
+      "share_tokens": 0.00025789555561104405,
+      "ratio_to_shuffled": 2.2488356620093146,
+      "ratio_to_repaired": 1.3486284289276809
+    },
+    "9": {
+      "types": 72,
+      "tokens": 10916,
+      "types_shuffled": 28.4,
+      "types_repaired": 69.9,
+      "share_types": 2.838150897387837e-05,
+      "share_tokens": 1.2821426909309407e-05,
+      "ratio_to_shuffled": 2.535211267605634,
+      "ratio_to_repaired": 1.0300429184549356
+    },
+    "10": {
+      "types": 96,
+      "tokens": 13195,
+      "types_shuffled": 32.2,
+      "types_repaired": 77.1,
+      "share_types": 3.784201196517116e-05,
+      "share_tokens": 1.549823452439883e-05,
+      "ratio_to_shuffled": 2.981366459627329,
+      "ratio_to_repaired": 1.245136186770428
+    },
+    "11": {
+      "types": 88,
+      "tokens": 17082,
+      "types_shuffled": 30.7,
+      "types_repaired": 71.9,
+      "share_types": 3.468851096807356e-05,
+      "share_tokens": 2.0063724300551784e-05,
+      "ratio_to_shuffled": 2.8664495114006514,
+      "ratio_to_repaired": 1.2239221140472878
+    },
+    "12": {
+      "types": 69,
+      "tokens": 19601,
+      "types_shuffled": 29.2,
+      "types_repaired": 69.2,
+      "share_types": 2.719894609996677e-05,
+      "share_tokens": 2.3022424775501436e-05,
+      "ratio_to_shuffled": 2.363013698630137,
+      "ratio_to_repaired": 0.9971098265895953
+    },
+    "13": {
+      "types": 3,
+      "tokens": 71,
+      "types_shuffled": 1.3,
+      "types_repaired": 5.0,
+      "share_types": 1.1825628739115987e-06,
+      "share_tokens": 8.33933043753177e-08,
+      "ratio_to_shuffled": 2.3076923076923075,
+      "ratio_to_repaired": 0.6
+    },
+    "14": {
+      "types": 5,
+      "tokens": 86,
+      "types_shuffled": 1.8,
+      "types_repaired": 3.0,
+      "share_types": 1.970938123185998e-06,
+      "share_tokens": 1.0101160811658199e-07,
+      "ratio_to_shuffled": 2.7777777777777777,
+      "ratio_to_repaired": 1.6666666666666667
+    },
+    "15": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.3,
+      "types_repaired": 2.5,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": 0.0,
+      "ratio_to_repaired": 0.0
+    },
+    "16": {
+      "types": 1,
+      "tokens": 5,
+      "types_shuffled": 1.0,
+      "types_repaired": 3.4,
+      "share_types": 3.9418762463719956e-07,
+      "share_tokens": 5.8727679137547665e-09,
+      "ratio_to_shuffled": 1.0,
+      "ratio_to_repaired": 0.29411764705882354
+    },
+    "17": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "18": {
+      "types": 1,
+      "tokens": 14,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 3.9418762463719956e-07,
+      "share_tokens": 1.6443750158513347e-08,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "19": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.1,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": 0.0,
+      "ratio_to_repaired": null
+    },
+    "20": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.2,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": 0.0
+    },
+    "21": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "22": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "23": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "24": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "25": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "26": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "27": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "28": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "29": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "30": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "31": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "32": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "33": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "34": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "35": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "36": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "37": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "38": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "39": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "40": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "41": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "42": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "43": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "44": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "46": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "48": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "50": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "58": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "63": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "80": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    },
+    "85": {
+      "types": 0,
+      "tokens": 0,
+      "types_shuffled": 0.0,
+      "types_repaired": 0.0,
+      "share_types": 0.0,
+      "share_tokens": 0.0,
+      "ratio_to_shuffled": null,
+      "ratio_to_repaired": null
+    }
+  },
+  "near_palindromes": {
+    "1": {
+      "types": 8037,
+      "tokens": 16652181,
+      "types_shuffled": 7281.8,
+      "types_repaired": 8057.4,
+      "share_types": 0.003168085939209173,
+      "share_tokens": 0.019558878854167353,
+      "ratio_to_shuffled": 1.103710621000302,
+      "ratio_to_repaired": 0.9974681659095986
+    },
+    "2": {
+      "types": 19866,
+      "tokens": 7781234,
+      "types_shuffled": 19153.5,
+      "types_repaired": 18252.9,
+      "share_types": 0.007830931351042606,
+      "share_tokens": 0.009139476272923532,
+      "ratio_to_shuffled": 1.0371994674602554,
+      "ratio_to_repaired": 1.088374997945532
+    },
+    "3": {
+      "types": 22061,
+      "tokens": 6263643,
+      "types_shuffled": 21312.4,
+      "types_repaired": 20445.3,
+      "share_types": 0.00869617318712126,
+      "share_tokens": 0.0073569843267229295,
+      "ratio_to_shuffled": 1.0351250914960304,
+      "ratio_to_repaired": 1.0790254973025586
+    },
+    "4": {
+      "types": 19202,
+      "tokens": 4308930,
+      "types_shuffled": 19395.4,
+      "types_repaired": 18218.6,
+      "share_types": 0.007569190768283506,
+      "share_tokens": 0.005061069169323066,
+      "ratio_to_shuffled": 0.9900285634738133,
+      "ratio_to_repaired": 1.0539778029047238
+    }
+  }
+}
