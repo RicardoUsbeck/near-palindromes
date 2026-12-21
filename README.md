@@ -16,3 +16,8 @@ Markup removal is heuristic; tables, templates and references are not counted.
 
 `results/de` was made from the German Wikipedia dump of 2026-12-01 (`corpus/fetch_dump.sh dewiki
 20261201 data/dewiki`), one word list per dump part, all passed to `analyze.py`.
+
+`corpus/edge.py` counts the second case, an exact palindrome plus 1 to 3 letters at one edge
+(Lagerregale). It needs numpy and writes the `results/de/edge_*` files:
+
+    python corpus/edge.py data/counts/*.tsv.gz --out results/de
