@@ -1,0 +1,59 @@
+case,list,words,side,model,observed,expected,ratio,low,high
+mittenfall,german,334318,both,halves,309,301.7,1.024,0.915,1.133
+mittenfall,german,334318,both,halves_cv,309,325.1,0.951,0.845,1.051
+randfall,german,342190,suffix,halves,338,353.2,0.957,0.725,1.187
+randfall,german,342190,suffix,centre,338,223.4,1.513,1.216,1.784
+randfall,german,342190,suffix,centre_cv,338,295.8,1.143,0.934,1.336
+randfall,german,342190,prefix,halves,389,524.0,0.742,0.506,1.006
+randfall,german,342190,prefix,centre,389,387.4,1.004,0.771,1.222
+randfall,german,342190,prefix,centre_cv,387,416.9,0.928,0.805,1.06
+mittenfall,"german, 100 or more",126404,both,halves,153,160.7,0.952,0.828,1.097
+mittenfall,"german, 100 or more",126404,both,halves_cv,153,169.6,0.902,0.796,1.038
+randfall,"german, 100 or more",131721,suffix,halves,187,191.0,0.979,0.705,1.26
+randfall,"german, 100 or more",131721,suffix,centre,187,122.0,1.532,1.187,1.879
+randfall,"german, 100 or more",131721,suffix,centre_cv,187,163.9,1.141,0.886,1.425
+randfall,"german, 100 or more",131721,prefix,halves,234,278.1,0.841,0.548,1.181
+randfall,"german, 100 or more",131721,prefix,centre,234,227.3,1.029,0.783,1.253
+randfall,"german, 100 or more",131721,prefix,centre_cv,233,247.2,0.942,0.777,1.118
+mittenfall,Wiktionary forms,819429,both,halves,533,485.2,1.099,0.998,1.215
+mittenfall,Wiktionary forms,819429,both,halves_cv,533,524.0,1.017,0.936,1.109
+randfall,Wiktionary forms,828958,suffix,halves,540,608.6,0.887,0.702,1.113
+randfall,Wiktionary forms,828958,suffix,centre,540,380.7,1.418,1.19,1.639
+randfall,Wiktionary forms,828958,suffix,centre_cv,540,496.9,1.087,0.932,1.271
+randfall,Wiktionary forms,828958,prefix,halves,720,1021.5,0.705,0.488,1.0
+randfall,Wiktionary forms,828958,prefix,centre,720,671.6,1.072,0.824,1.356
+randfall,Wiktionary forms,828958,prefix,centre_cv,720,735.0,0.98,0.795,1.185
+mittenfall,Wiktionary lemmas,144347,both,halves,139,135.3,1.028,0.873,1.197
+mittenfall,Wiktionary lemmas,144347,both,halves_cv,139,131.3,1.058,0.894,1.233
+randfall,Wiktionary lemmas,148189,suffix,halves,165,155.8,1.059,0.823,1.319
+randfall,Wiktionary lemmas,148189,suffix,centre,165,104.2,1.584,1.271,1.895
+randfall,Wiktionary lemmas,148189,suffix,centre_cv,165,135.0,1.222,0.997,1.473
+randfall,Wiktionary lemmas,148189,prefix,halves,226,218.9,1.032,0.715,1.406
+randfall,Wiktionary lemmas,148189,prefix,centre,226,229.9,0.983,0.777,1.205
+randfall,Wiktionary lemmas,148189,prefix,centre_cv,226,231.4,0.977,0.797,1.158
+mittenfall,Wikipedia unfiltered,2383976,both,halves,3589,3032.2,1.184,1.144,1.222
+mittenfall,Wikipedia unfiltered,2383976,both,halves_cv,3589,3074.0,1.168,1.128,1.205
+randfall,Wikipedia unfiltered,2497454,suffix,halves,4307,4280.8,1.006,0.876,1.131
+randfall,Wikipedia unfiltered,2497454,suffix,centre,4307,3263.4,1.32,1.183,1.442
+randfall,Wikipedia unfiltered,2497454,suffix,centre_cv,4307,4174.0,1.032,0.939,1.109
+randfall,Wikipedia unfiltered,2497454,prefix,halves,5908,5807.6,1.017,0.848,1.221
+randfall,Wikipedia unfiltered,2497454,prefix,centre,5908,4692.1,1.259,1.089,1.465
+randfall,Wikipedia unfiltered,2497454,prefix,centre_cv,5907,5695.3,1.037,0.908,1.207
+mittenfall,"german, arm n/5",334318,both,halves,676,657.6,1.028,0.952,1.109
+mittenfall,"german, arm n/5",334318,both,halves_cv,676,684.4,0.988,0.921,1.053
+mittenfall,"german, arm n/3",334318,both,halves,81,82.8,0.978,0.79,1.162
+mittenfall,"german, arm n/3",334318,both,halves_cv,81,103.7,0.781,0.633,0.923
+mittenfall,"german, families of 3 letters",334318,both,halves,309,301.7,1.024,0.899,1.149
+mittenfall,"german, families of 3 letters",334318,both,halves_cv,309,325.1,0.951,0.84,1.067
+mittenfall,"german, no inflections",154651,both,halves,151,141.0,1.071,0.914,1.246
+mittenfall,"german, no inflections",154651,both,halves_cv,151,145.8,1.036,0.891,1.216
+randfall,"german, no inflections",159615,suffix,halves,200,189.9,1.053,0.824,1.291
+randfall,"german, no inflections",159615,suffix,centre,200,122.2,1.637,1.338,1.876
+randfall,"german, no inflections",159615,suffix,centre_cv,200,164.9,1.213,1.006,1.428
+randfall,"german, no inflections",159615,prefix,halves,197,264.9,0.744,0.525,1.037
+randfall,"german, no inflections",159615,prefix,centre,197,194.7,1.012,0.753,1.259
+randfall,"german, no inflections",159615,prefix,centre_cv,195,202.0,0.966,0.783,1.145
+mittenfall,"german, 20 or more",230387,both,halves,239,239.9,0.996,0.882,1.131
+mittenfall,"german, 20 or more",230387,both,halves_cv,239,253.3,0.944,0.842,1.066
+mittenfall,"german, 1000 or more",36038,both,halves,60,66.6,0.9,0.709,1.101
+mittenfall,"german, 1000 or more",36038,both,halves_cv,60,70.8,0.848,0.676,1.042

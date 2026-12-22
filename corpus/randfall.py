@@ -1,6 +1,6 @@
-"""Case 2: words that are an exact palindrome plus 1 to 3 letters at one edge.
+"""Randfall: fast-symmetrische Palindrome, an exact palindrome plus 1 to 3 letters at one edge.
 
-    python corpus/edge.py words.tsv.gz [more parts] --out results/de      (needs numpy)
+    python corpus/randfall.py words.tsv.gz [more parts] --out results/de      (needs numpy)
 
 A word W of length n that is no palindrome itself splits as
   suffix  W = P + S      prefix  W = S + P      with |S| = l and P a palindrome,
@@ -13,7 +13,7 @@ random among words of equal length. The expected number of palindromic cores is
 computed exactly. Intervals come from a bootstrap over word families (words sharing
 the 4 letters at the core's outer edge).
 
-Writes edge_splits.csv, edge_affixes.csv, edge_examples.csv, edge_summary.json.
+Writes randfall_splits.csv, randfall_affixes.csv, randfall_examples.csv, randfall_summary.json.
 """
 import argparse
 import json
@@ -23,26 +23,10 @@ from collections import Counter, defaultdict
 
 import numpy as np
 
-from analyze import load, write_csv
+from definitions import MAX_L, MIN_CORE, splits
+from mittenfall import load, write_csv
 
-MAX_L = 3
-MIN_CORE = 3
 SIDES = ("suffix", "prefix")
-
-
-def splits(word):
-    """All (side, l, core, affix) of a word; none if it is a palindrome."""
-    if word == word[::-1]:
-        return []
-    found = []
-    for l in range(1, MAX_L + 1):
-        if len(word) - l < MIN_CORE:
-            break
-        for side, core, affix in (("suffix", word[:-l], word[-l:]),
-                                  ("prefix", word[l:], word[:l])):
-            if core == core[::-1]:
-                found.append((side, l, core, affix))
-    return found
 
 
 def _keys(columns):
@@ -166,18 +150,18 @@ def main():
         groups = pool.map(_group, sorted(jobs, key=lambda j: -len(j[0])), chunksize=1)
 
     exact = {(side, l, n - l): e[0] for (n, side, l), _, e in groups}
-    write_csv(os.path.join(args.out, "edge_splits.csv"),
+    write_csv(os.path.join(args.out, "randfall_splits.csv"),
               ["side", "l", "core_length", "types", "tokens", "types_core_attested", "types_expected"],
               [(*key, table[key]["types"], table[key]["tokens"], table[key]["attested"], round(e, 2))
                for key, e in sorted(exact.items()) if table[key]["types"] or e >= 0.01])
     pooled = Counter()
     for (side, l, affix, _), c in affixes.items():
         pooled[side, l, affix] += c
-    write_csv(os.path.join(args.out, "edge_affixes.csv"),
+    write_csv(os.path.join(args.out, "randfall_affixes.csv"),
               ["side", "l", "affix", "types_strong", "types_strong_core_attested"],
               [(*key, c, affixes[(*key, True)])
                for key, c in sorted(pooled.items(), key=lambda x: (x[0][:2], -x[1], x[0]))])
-    write_csv(os.path.join(args.out, "edge_examples.csv"),
+    write_csv(os.path.join(args.out, "randfall_examples.csv"),
               ["side", "l", "core_length", "kind", "rank", "word", "core", "count"],
               [(*key, r, *row) for key, rows in sorted(examples.items())
                for r, row in enumerate(rows, 1)])
@@ -193,7 +177,7 @@ def main():
         "splits_strong_by_side_and_l": strong,
         "splits_by_core_length": {c: ratio(groups, lambda n, s, l: n - l == c) for c in range(3, 13)},
     }
-    with open(os.path.join(args.out, "edge_summary.json"), "w", encoding="utf-8") as f:
+    with open(os.path.join(args.out, "randfall_summary.json"), "w", encoding="utf-8") as f:
         json.dump(summary, f, indent=2, ensure_ascii=False)
     print(json.dumps(summary, indent=2, ensure_ascii=False))
 

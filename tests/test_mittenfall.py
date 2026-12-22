@@ -11,7 +11,7 @@ import pytest
 CORPUS = pathlib.Path(__file__).parents[1] / "corpus"
 sys.path.insert(0, str(CORPUS))
 
-from mirror import (is_near_palindrome, is_strong_near_palindrome,  # noqa: E402
+from definitions import (is_near_palindrome, is_strong_near_palindrome,  # noqa: E402
                     is_weak_near_palindrome, profile)
 from wikitext import strip_markup  # noqa: E402
 
@@ -63,14 +63,14 @@ def test_pipeline(tmp_path):
     assert (meta["articles"], meta["tokens_raw"], meta["tokens_dropped"]) == (2, 9, 2)
 
     res = tmp_path / "res"
-    subprocess.run([sys.executable, CORPUS / "analyze.py", out, "--out", res,
+    subprocess.run([sys.executable, CORPUS / "mittenfall.py", out, "--out", res,
                     "--min-count", "1"], check=True)
-    summary = json.loads((res / "summary.json").read_text())
+    summary = json.loads((res / "mittenfall_summary.json").read_text())
     assert summary["types"] == 3  # nato is an acronym
     assert summary["palindromes"]["types"] == 1
     assert summary["near_palindromes"]["1"]["types"] == 1
     assert summary["strong_near_palindromes"]["types"] == 0
-    table = list(csv.DictReader(open(res / "by_length.csv")))
+    table = list(csv.DictReader(open(res / "mittenfall_by_length.csv")))
     assert sum(int(r["types_any"]) for r in table) == 3
 
 

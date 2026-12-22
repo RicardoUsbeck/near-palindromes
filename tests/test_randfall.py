@@ -7,7 +7,8 @@ import pytest
 
 sys.path.insert(0, str(pathlib.Path(__file__).parents[1] / "corpus"))
 
-from edge import expectation_parts, expected, family_draw, splits  # noqa: E402
+from definitions import splits  # noqa: E402
+from randfall import expectation_parts, expected, family_draw  # noqa: E402
 
 
 @pytest.mark.parametrize("word, found", [
