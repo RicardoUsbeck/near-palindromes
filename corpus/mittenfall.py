@@ -1,13 +1,13 @@
-"""Palindromes and near-palindromes in a word-frequency list.
+"""Mittenfall: palindromes and near-palindromes (nahe Palindrome) in a word-frequency list.
 
-    python corpus/analyze.py words.tsv.gz [more parts] --out results/de
+    python corpus/mittenfall.py words.tsv.gz [more parts] --out results/de
 
 Writes
-  profiles.csv  n, k, arm, types, tokens, types_shuffled   (everything derives from this)
-  by_length.csv per length n and k: any position, near-palindromes, share, shuffled baseline
-  by_radius.csv per length n and core radius r = n // 2 - arm: weak near-palindromes (k <= r)
-  examples.csv  most frequent words per (n, k) for palindromes and near-palindromes
-  summary.json
+  mittenfall_profiles.csv  n, k, arm, types, tokens, types_shuffled   (everything derives from this)
+  mittenfall_by_length.csv per length n and k: any position, near-palindromes, share, shuffled baseline
+  mittenfall_by_radius.csv per length n and core radius r = n // 2 - arm: weak near-palindromes (k <= r)
+  mittenfall_examples.csv  most frequent words per (n, k) for palindromes and near-palindromes
+  mittenfall_summary.json
 
 Baseline: every type's letters are shuffled `--shuffles` times (fixed seed), which
 keeps length and letters but destroys order. `types_repaired`, the stricter baseline,
@@ -26,7 +26,7 @@ import os
 import random
 from collections import Counter, defaultdict
 
-from mirror import (is_near_palindrome, is_strong_near_palindrome,
+from definitions import (is_near_palindrome, is_strong_near_palindrome,
                     is_weak_near_palindrome, profile)
 
 
@@ -135,7 +135,7 @@ def main():
     paired = repaired_profiles(words, args.shuffles, args.seed)
 
     write_csv(
-        os.path.join(args.out, "profiles.csv"),
+        os.path.join(args.out, "mittenfall_profiles.csv"),
         ["n", "k", "arm", "types", "tokens", "types_shuffled", "types_repaired"],
         [(*p, types[p], toks[p], base[p] / args.shuffles, paired[p] / args.shuffles)
          for p in sorted(set(types) | set(base) | set(paired))],
@@ -170,13 +170,13 @@ def main():
             if is_weak_near_palindrome(n, k, arm):
                 radius[n, n // 2 - arm][name] += c / scale
     write_csv(
-        os.path.join(args.out, "by_radius.csv"),
+        os.path.join(args.out, "mittenfall_by_radius.csv"),
         ["n", "r", "arm_share", "types_n", "types", "tokens", "types_shuffled", "share_types"],
         [(n, r, 1 - r / (n // 2), n_types[n], int(c["types"]), int(c["tokens"]), c["shuffled"],
           c["types"] / n_types[n]) for (n, r), c in sorted(radius.items())],
     )
     write_csv(
-        os.path.join(args.out, "by_length.csv"),
+        os.path.join(args.out, "mittenfall_by_length.csv"),
         ["n", "k", "types_n", "tokens_n", "types_any", "tokens_any", "types_any_shuffled",
          "types_any_iid",
          "types_near", "tokens_near", "types_near_shuffled",
@@ -187,7 +187,7 @@ def main():
          for (n, k), a in sorted(any_.items())],
     )
     write_csv(
-        os.path.join(args.out, "examples.csv"),
+        os.path.join(args.out, "mittenfall_examples.csv"),
         ["n", "k", "kind", "rank", "word", "count"],
         [(n, k, "near_palindrome" if k else "palindrome", r, w, c)
          for (n, k), ws in sorted(examples.items()) for r, (w, c) in enumerate(ws, 1)]
@@ -223,7 +223,7 @@ def main():
             n: block(lambda p: p[0] == n and is_strong_near_palindrome(*p)) for n in sorted(n_types)},
         "near_palindromes": {k: block(lambda p: p[1] == k and is_near_palindrome(*p)) for k in range(1, 5)},
     }
-    with open(os.path.join(args.out, "summary.json"), "w", encoding="utf-8") as f:
+    with open(os.path.join(args.out, "mittenfall_summary.json"), "w", encoding="utf-8") as f:
         json.dump(summary, f, indent=2, ensure_ascii=False)
     print(json.dumps(summary, indent=2, ensure_ascii=False))
 

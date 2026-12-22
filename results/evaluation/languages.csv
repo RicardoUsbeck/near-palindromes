@@ -1,0 +1,105 @@
+language,words,case,side,model,observed,expected,ratio,low,high
+ca,88871,mittenfall,both,halves,192,204.0,0.941,0.821,1.076
+ca,88871,mittenfall,both,halves_cv,192,198.5,0.967,0.843,1.106
+ca,88871,"mittenfall without re, de",both,halves,178,182.7,0.974,0.846,1.122
+ca,88871,"mittenfall without re, de",both,halves_cv,178,174.8,1.018,0.875,1.179
+ca,88871,randfall,suffix,halves,207,339.4,0.61,0.435,0.807
+ca,88871,randfall,suffix,centre_cv,207,239.3,0.865,0.67,1.073
+ca,88871,randfall,prefix,halves,268,410.7,0.653,0.462,0.88
+ca,88871,randfall,prefix,centre_cv,268,283.2,0.946,0.772,1.125
+cs,472322,mittenfall,both,halves,232,287.3,0.808,0.705,0.917
+cs,472322,mittenfall,both,halves_cv,232,276.9,0.838,0.734,0.946
+cs,472322,"mittenfall without re, de",both,halves,226,285.2,0.792,0.691,0.896
+cs,472322,"mittenfall without re, de",both,halves_cv,226,274.7,0.823,0.721,0.929
+cs,472322,randfall,suffix,halves,605,945.7,0.64,0.494,0.754
+cs,472322,randfall,suffix,centre_cv,605,694.8,0.871,0.689,1.044
+cs,472322,randfall,prefix,halves,514,931.4,0.552,0.443,0.665
+cs,472322,randfall,prefix,centre_cv,514,508.9,1.01,0.863,1.173
+de,481299,mittenfall,both,halves,483,460.3,1.049,0.957,1.155
+de,481299,mittenfall,both,halves_cv,483,473.0,1.021,0.94,1.121
+de,481299,"mittenfall without re, de",both,halves,365,342.5,1.066,0.952,1.193
+de,481299,"mittenfall without re, de",both,halves_cv,365,355.3,1.027,0.932,1.146
+de,481299,randfall,suffix,halves,430,499.2,0.861,0.698,1.038
+de,481299,randfall,suffix,centre_cv,429,400.4,1.071,0.914,1.242
+de,481299,randfall,prefix,halves,555,724.8,0.766,0.617,0.945
+de,481299,randfall,prefix,centre_cv,554,584.7,0.947,0.84,1.061
+en,165621,mittenfall,both,halves,551,407.4,1.353,1.247,1.492
+en,165621,mittenfall,both,halves_cv,551,410.5,1.342,1.229,1.472
+en,165621,"mittenfall without re, de",both,halves,341,262.5,1.299,1.155,1.465
+en,165621,"mittenfall without re, de",both,halves_cv,341,271.6,1.255,1.118,1.424
+en,165621,randfall,suffix,halves,580,484.1,1.198,0.981,1.423
+en,165621,randfall,suffix,centre_cv,572,481.2,1.189,1.007,1.385
+en,165621,randfall,prefix,halves,551,606.8,0.908,0.721,1.152
+en,165621,randfall,prefix,centre_cv,542,467.1,1.16,0.988,1.326
+es,191858,mittenfall,both,halves,471,449.6,1.048,0.953,1.146
+es,191858,mittenfall,both,halves_cv,471,467.9,1.007,0.913,1.101
+es,191858,"mittenfall without re, de",both,halves,448,432.2,1.037,0.935,1.141
+es,191858,"mittenfall without re, de",both,halves_cv,448,453.6,0.988,0.897,1.086
+es,191858,randfall,suffix,halves,638,719.7,0.887,0.698,1.101
+es,191858,randfall,suffix,centre_cv,629,550.2,1.143,0.93,1.407
+es,191858,randfall,prefix,halves,624,822.4,0.759,0.592,0.945
+es,191858,randfall,prefix,centre_cv,613,524.3,1.169,0.987,1.407
+fi,638633,mittenfall,both,halves,844,642.4,1.314,1.225,1.413
+fi,638633,mittenfall,both,halves_cv,844,636.5,1.326,1.236,1.423
+fi,638633,"mittenfall without re, de",both,halves,843,641.2,1.315,1.226,1.415
+fi,638633,"mittenfall without re, de",both,halves_cv,843,635.4,1.327,1.237,1.423
+fi,638633,randfall,suffix,halves,1385,929.0,1.491,1.278,1.701
+fi,638633,randfall,suffix,centre_cv,1385,1284.0,1.079,0.931,1.213
+fi,638633,randfall,prefix,halves,3008,1626.5,1.849,1.273,2.415
+fi,638633,randfall,prefix,centre_cv,3008,2418.3,1.244,1.008,1.462
+fr,174948,mittenfall,both,halves,439,361.0,1.216,1.11,1.313
+fr,174948,mittenfall,both,halves_cv,439,366.2,1.199,1.102,1.291
+fr,174948,"mittenfall without re, de",both,halves,276,261.2,1.057,0.936,1.171
+fr,174948,"mittenfall without re, de",both,halves_cv,276,274.9,1.004,0.894,1.101
+fr,174948,randfall,suffix,halves,548,501.2,1.093,0.819,1.394
+fr,174948,randfall,suffix,centre_cv,548,522.3,1.049,0.861,1.236
+fr,174948,randfall,prefix,halves,832,647.3,1.285,0.717,2.014
+fr,174948,randfall,prefix,centre_cv,832,697.8,1.192,0.981,1.326
+it,189604,mittenfall,both,halves,219,258.6,0.847,0.735,0.959
+it,189604,mittenfall,both,halves_cv,219,232.0,0.944,0.825,1.065
+it,189604,"mittenfall without re, de",both,halves,217,256.4,0.846,0.732,0.958
+it,189604,"mittenfall without re, de",both,halves_cv,217,229.7,0.945,0.827,1.067
+it,189604,randfall,suffix,halves,783,619.8,1.263,1.0,1.56
+it,189604,randfall,suffix,centre_cv,775,749.4,1.034,0.865,1.183
+it,189604,randfall,prefix,halves,1324,964.5,1.373,1.027,1.765
+it,189604,randfall,prefix,centre_cv,1315,1285.2,1.023,0.792,1.234
+nb,204913,mittenfall,both,halves,259,282.6,0.917,0.809,1.028
+nb,204913,mittenfall,both,halves_cv,259,268.9,0.963,0.84,1.073
+nb,204913,"mittenfall without re, de",both,halves,202,221.4,0.912,0.793,1.036
+nb,204913,"mittenfall without re, de",both,halves_cv,202,207.6,0.973,0.835,1.095
+nb,204913,randfall,suffix,halves,225,298.2,0.754,0.606,0.936
+nb,204913,randfall,suffix,centre_cv,225,225.5,0.998,0.84,1.191
+nb,204913,randfall,prefix,halves,587,679.2,0.864,0.598,1.089
+nb,204913,randfall,prefix,centre_cv,587,580.6,1.011,0.882,1.138
+nl,189006,mittenfall,both,halves,205,229.5,0.893,0.768,1.021
+nl,189006,mittenfall,both,halves_cv,205,237.7,0.863,0.754,0.985
+nl,189006,"mittenfall without re, de",both,halves,160,203.0,0.788,0.68,0.905
+nl,189006,"mittenfall without re, de",both,halves_cv,160,210.8,0.759,0.66,0.874
+nl,189006,randfall,suffix,halves,259,286.4,0.904,0.704,1.084
+nl,189006,randfall,suffix,centre_cv,258,316.3,0.816,0.657,1.003
+nl,189006,randfall,prefix,halves,358,401.9,0.891,0.66,1.143
+nl,189006,randfall,prefix,centre_cv,358,480.0,0.746,0.612,0.894
+pl,348890,mittenfall,both,halves,168,185.5,0.906,0.786,1.058
+pl,348890,mittenfall,both,halves_cv,168,174.3,0.964,0.831,1.128
+pl,348890,"mittenfall without re, de",both,halves,159,183.7,0.866,0.731,1.012
+pl,348890,"mittenfall without re, de",both,halves_cv,159,172.9,0.92,0.783,1.073
+pl,348890,randfall,suffix,halves,446,640.7,0.696,0.486,0.898
+pl,348890,randfall,suffix,centre_cv,446,435.3,1.025,0.782,1.309
+pl,348890,randfall,prefix,halves,340,643.0,0.529,0.413,0.664
+pl,348890,randfall,prefix,centre_cv,340,295.9,1.149,0.978,1.368
+pt,125084,mittenfall,both,halves,322,342.8,0.939,0.836,1.043
+pt,125084,mittenfall,both,halves_cv,322,334.3,0.963,0.875,1.063
+pt,125084,"mittenfall without re, de",both,halves,296,326.9,0.906,0.81,1.0
+pt,125084,"mittenfall without re, de",both,halves_cv,296,321.5,0.921,0.835,1.017
+pt,125084,randfall,suffix,halves,386,434.8,0.888,0.634,1.149
+pt,125084,randfall,suffix,centre_cv,380,380.8,0.998,0.817,1.191
+pt,125084,randfall,prefix,halves,477,518.2,0.921,0.725,1.148
+pt,125084,randfall,prefix,centre_cv,471,431.8,1.091,0.94,1.32
+sv,221973,mittenfall,both,halves,284,301.1,0.943,0.837,1.053
+sv,221973,mittenfall,both,halves_cv,284,298.1,0.953,0.848,1.061
+sv,221973,"mittenfall without re, de",both,halves,252,279.7,0.901,0.8,1.0
+sv,221973,"mittenfall without re, de",both,halves_cv,252,275.0,0.916,0.81,1.03
+sv,221973,randfall,suffix,halves,243,300.8,0.808,0.616,1.006
+sv,221973,randfall,suffix,centre_cv,243,223.1,1.089,0.867,1.341
+sv,221973,randfall,prefix,halves,493,559.8,0.881,0.675,1.113
+sv,221973,randfall,prefix,centre_cv,491,451.6,1.087,0.945,1.221
