@@ -10,6 +10,22 @@ the code use the same two cases:
 
 Words with errors at other places are not studied.
 
+## Notebook
+
+`near-palindromes.ipynb` contains the whole code in one place, from the definitions to all
+tables, with explanations in German and saved outputs. `docs/index.html` is the same notebook
+as a web page for GitHub Pages. It needs only Jupyter, installs the other packages itself, and
+expects the Wikipedia word list in `data/` (or counts it from the dump, see its section 4.1).
+Its numbers match `results/`, except that the word list has no words of 3 letters: whether a
+core of 3 letters is itself a word is therefore left blank.
+
+After a change, run the notebook and rebuild the page:
+
+    jupyter nbconvert --to notebook --execute --inplace near-palindromes.ipynb
+    jupyter nbconvert --to html --HTMLExporter.language_code=de --output-dir docs --output index \
+        --HTMLExporter.mathjax_url="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-AMS_CHTML-full,Safe" \
+        near-palindromes.ipynb
+
 ## Files
 
 | Path | Mittenfall | Randfall |
